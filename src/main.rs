@@ -1,4 +1,4 @@
-use train_opt::data::load::load_instance;
+use train_opt::instance::load::load_instance;
 
 use std::{env, process};
 
